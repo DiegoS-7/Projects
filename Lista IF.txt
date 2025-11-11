@@ -1,0 +1,173 @@
+Nome: Diego José Campos Silveira | Curso: Ciências da Computação
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ex 1)
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+
+int main()
+{
+   setlocale(LC_ALL,"portuguese");
+   float preco;
+
+
+   printf("\nDigite o preço de fábrica do carro:");
+   scanf("%f%*c",&preco);
+
+   if (preco <= 12000){
+       printf("\nO preço do carro ao consumidor final será: %.2f", preco*1.05);
+   }
+
+    else if (preco > 12000 && preco <= 25000) {
+       printf("\n O preço do carro ao consumidor final será:%.2f", preco*1.25);
+   }
+
+    else if (preco > 25000){
+       printf("\n O preço do carro ao consumidor final será: %.2f", preco*1.35);
+
+    }
+      system("pause");
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ex 2)
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+
+int main()
+{
+   setlocale(LC_ALL,"portuguese"); 
+  //x=salario y=bonificação/imposto
+   float x, y, z;
+
+   printf("\nDigite o salário:R$");
+         scanf("%f%*c", &x);
+
+   if (x <= 350){
+       x = x + 100;
+       y = (x * 7)/100;
+       x = x - y;
+
+    printf("\nO salário com a bonificação será: %.2f", x);
+    }
+
+   else if (x > 350 && x < 600){
+            x = x + 75;
+            y = (x * 7)/100;
+            x = x - y;
+   printf("\nO salário com a bonificação será: %.2f", x);
+   }
+
+   else if ( x >= 600 && x <= 900){
+            x = x + 50;
+            y = (x * 7)/100;
+            x = x - y;
+    printf("\nO salário com a bonificação será: %.2f", x);
+   }
+   else {
+        x = x + 35;
+        y = (x * 7)/100;
+        x = x - y;
+    printf("\nO salário com a bonificação será: %.2f", x);
+   }
+
+   system("pause");
+return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ex 3)
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+
+int main()
+{
+
+setlocale(LC_ALL,"portuguese");
+
+
+    float preco,novop;
+    char classif[50];
+    
+    
+    printf("\nDigite o preço do produto que deseja:");
+           scanf("%f%*c", &preco);
+
+    if(preco <= 50){
+        novop = preco + preco *0.05;
+    }
+    else if(preco > 50 && preco <= 100){
+            novop = preco + preco *0.1;
+    }
+    else{
+        novop = preco + preco *0.15;
+    }
+
+    if(novop <= 80){
+        strcpy(classif,"Produto Barato");
+    }
+    else if(novop > 80 && novop <= 120){
+            strcpy(classif,"Produto Normal");
+    }
+    else if(novop > 120 && novop <= 200){
+            strcpy(classif,"Produto Caro");
+    }
+    else{
+        strcpy(classif,"Produto Muito Caro");
+    }
+
+    printf("\nO preço novo será de %.2f e o produto é classificado como %s.", novop,classif);
+
+
+ system("pause");
+return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ex 4)
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+
+int main()
+{
+   setlocale(LC_ALL,"portuguese");
+   int idade;
+
+   printf("\nDigite a idade do nadador:");
+         scanf("%d%*c",&idade);
+
+    if (idade >= 5 && idade <= 7){
+       printf("\nO nadador é classificado como Infantil");
+    }
+   else if (idade >= 8 && idade <= 10){
+       printf("\nO nadador é classificado como Juvenil");
+
+   }
+   else if (idade >= 11 && idade <= 15){
+       printf("\nO nadador é classificado como Adolescente");
+
+   }
+   else if (idade >= 16 && idade <= 30){
+       printf("\nO nadador é classificado como Adulto");
+
+   }
+   else if (idade > 30){
+       printf("\nO nadador é classificado como Sênior");
+   }
+
+   else if (idade<5){
+       printf("\n O nadador não se classifica em nenhuma categoria");
+
+   }
+   system("pause");
+return 0;
+}

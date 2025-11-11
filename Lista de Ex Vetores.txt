@@ -1,0 +1,323 @@
+Nome: Diego José Campos Silveira    Curso: Ciências da Computação
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ex 1) 
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main(){
+
+    setlocale(LC_ALL, "Portuguese");
+
+    int vet[12];
+    int i, x, y;
+    int soma;
+    
+    
+    for(i=0;i<=11;i++)
+    {
+       printf("\nDigite um número inteiro correspondente ao vetor:");
+              scanf("%d%*c",&vet[i]);
+    }
+       printf("\nDigite qual vetor você deseja usar como x:");
+             scanf("%d%*c",&x);
+             
+       printf("\nDigite qual vetor você deseja usar como y:");
+             scanf("%d%*c",&y);
+
+
+    soma=vet[x]+vet[y];
+
+
+    printf("\nO valor da soma dos vetores x e y escolhidos é:%d",soma);
+
+     system("pause");
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ex 2)
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main(){
+
+ setlocale(LC_ALL, "Portuguese");
+
+ int vet[10];
+ int impares[10];
+ int x, qtdeimpar=0;
+
+       for(x=0;x<10;x++){
+         printf("\nDigite um numero inteiro correspondente ao vetor:");
+               scanf("%d%*c",&vet[x]);
+}
+        for(x=0;x<10;x++){
+
+         if (vet[x]%2!=0){
+           impares[qtdeimpar]= vet[x];
+           qtdeimpar++;
+        }
+    }
+
+        printf("Impares:");
+        for(x=0;x<qtdeimpar;x++)
+            printf("%d ",impares[x]);
+
+
+
+      printf("Qtde de Impares: %d",qtdeimpar);
+
+
+
+    system("pause");
+   return 0;
+}
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ex 3)
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main(){
+
+    setlocale(LC_ALL, "Portuguese");
+
+    int vet[16];
+    int i, x;
+
+    for(i=0, x=0; i<16; i++, x++){
+        printf("\nDigite o valor do vetor:");
+               scanf("%d", &vet[i]);
+    }
+
+    printf("\n O vetor escrito da forma inversa ficará: \n");
+
+    for(i=8; i<16; i++){
+        printf(" %d ", vet[i]);
+    }
+
+    for(i=0; i<8; i++){
+        printf(" %d% ", vet[i]);
+    }
+
+     system("pause");
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ex 4)
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main(){
+
+    setlocale(LC_ALL, "Portuguese");
+
+    int vet[20];
+    int x, i;
+    int a, b;
+    b=0;
+
+    for(x=0, i=0; x<20; x++, i++){
+        printf("\nDigite o valor do vetor: ");
+               scanf("%d", &vet[i]);
+    }
+
+    printf("\nDigite qual valor deseja usar como X: ");
+          scanf("%d", &a);
+
+    for(x=0; x<20; x++){
+        if(vet[x] == a){
+           printf("\nValor encontrado na %dª posição: \n");
+            b=1;
+        }
+    }
+    if(b == 0){
+       printf("\nPor obséquio digite novamente, o valor não foi encontrado \n");
+    }
+
+     system("pause");
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ex 5)
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main(){
+
+   setlocale(LC_ALL, "Portuguese");
+
+   int vet[40];
+   int pares[40];
+   int x, qtpar=0;
+
+
+   for(x=0;x<40;x++){
+   vet[x] = x+1;
+}
+
+    for(x=0;x<40;x++){
+    if (vet[x]%2==0){
+    pares[qtpar]= vet[x];
+    qtpar++;
+}
+    }
+
+    printf("Pares:");
+    for(x=0;x<qtpar;x++)
+        printf("%d ",pares[x]);
+
+
+        printf("Qtde de pares: %d",qtpar);
+
+    system("pause");
+   return 0;
+}
+_________________________________________________________________________________________________________________________________
+///não tinha certeza se podia deixar o usuário digitar ou não por ser uma quantidade alta de números, então fiz de duas maneiras.
+_________________________________________________________________________________________________________________________________
+Ex 5 jeito2)
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main(){
+
+   setlocale(LC_ALL, "Portuguese");
+
+   int vet[40];
+   int pares[40];
+   int x, qtpar=0;
+
+
+   for(x=0;x<40;x++){
+    printf("\nDigite um número inteiro correspondente ao vetor: ");
+          scanf("%d:", &vet[x]);
+}
+
+    for(x=0;x<40;x++){
+    if (vet[x]%2==0){
+    pares[qtpar]= vet[x];
+    qtpar++;
+}
+    }
+
+    printf("Pares:");
+    for(x=0;x<qtpar;x++)
+        printf("%d ",pares[x]);
+
+
+        printf("Qtde de pares: %d",qtpar);
+
+     system("pause");
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ex 6)
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main(){
+
+    setlocale(LC_ALL, "Portuguese");
+
+    int vet[40];
+    int x, i, contpar=0;
+
+    for(x=0, i=0; x<40; x++, i++){
+        printf("\nDigite o número inteiro relacionado ao valor do vetor, números negativos serão zerados:");
+               scanf("%d", &vet[i]);
+
+        if(vet[i] < 0){
+           vet[i] = 0;
+        }
+    }
+
+    printf("\nValores do vetor:");
+
+    for(x=0; x<40; x++){
+        printf(" %d ", vet[x]);
+    }
+
+     system("pause");
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ex 7)
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main(){
+
+    setlocale(LC_ALL, "Portuguese");
+
+    int vet1[6];
+    int vet2[6];
+    int vet3[12];
+    int x, i;
+
+    printf("\n Primeiro Vetor \n");
+    for(x=0, i=0; x<6; x++, i++){
+        printf("  Digite o número inteiro correspondente ao vetor:");
+               scanf("%d", &vet1[i]);
+    }
+
+    printf("\n Segundo Vetor \n");
+    for(x=0, i=0; x<6; x++, i++){
+        printf("  Digite o número inteiro correspondente ao vetor:");
+               scanf("%d", &vet2[i]);
+    }
+
+    for(x=0; x<12; x++){
+        if(x%2 == 0){
+            vet3[x] = vet1[x/2];
+        }
+        if(x%2 == 1){
+            vet3[x] = vet2[x/2];
+        }
+    }
+
+    printf("\nVetor Final com a junção dos dois vetores:\n");
+
+    for(x=0; x<12; x++){
+        printf(" %d ", vet3[x]);
+    }
+
+
+     system("pause");
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ex 8) 
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main(){
+
+    setlocale(LC_ALL, "Portuguese");
+
+    int vet[11];
+    int x;
+    int soma=0;
+
+
+    for(x=0;x<=11;x++){
+    printf("\n\nDigite um número inteiro correspondente ao vetor: ");
+          scanf("%d", &vet[x]);
+
+    soma = soma+vet[x];
+
+    printf("\nO resultado da soma dos vetores com seus anteriores é: %d", soma);
+
+    }
+
+     system ("pause");
+    return 0;
+}  

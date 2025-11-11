@@ -1,0 +1,183 @@
+Nome:Diego José Campos Silveira Curso:Ciências da Computação
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ex 1)
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+int main()
+{
+    setlocale(LC_ALL, "portuguese");
+    float salario, totalgasto;
+
+
+    printf("\nDigite o valor do seu salário");
+           scanf("%d", &salario);
+
+    printf("\nInforme o valor gasto");
+           scanf("%d", &totalgasto);
+
+
+    if(salario>totalgasto){
+       printf("\nO valor gasto está dentro do orçamento.");
+    }
+
+    else if (salario<totalgasto){
+        printf("\nO valor gasto estourou o orçamento.");
+    }
+
+    system("pause");
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ex 2)
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main()
+{
+    setlocale(LC_ALL, "portuguese");
+    int numero;
+
+    printf("\nDigite um número inteiro divisível por cinco:");
+           scanf("%d", &numero);
+
+
+    if(numero % 5 == 0){
+       printf("\nO número %d é divisível por cinco",numero);
+    }
+
+    else {
+       printf("\nO número %d não é divisível por cinco",numero);
+
+       }
+
+    system("pause");
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ex 3)
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+int main()
+{
+    setlocale(LC_ALL, "portuguese");
+    int i;
+    float a, b, c, media_aritmetica, media_ponderada;
+
+    printf("\nDigite um número inteiro e positivo:");
+           scanf("%d",&i);
+
+
+    if(i<=0){
+       printf("\nOpa amigão por favor digite um valor inteiro e positivo:");
+
+    }
+
+    if(i>0){
+       printf("\nDigite o valor correspondente de A:");
+              scanf("%f",&a);
+       printf("\nDigite o valor correspondente de B:");
+              scanf("%f",&b);
+       printf("\nDigite o valor correspondente de C:");
+              scanf("%f",&c);
+
+    }
+
+    if((i%2)== 0){
+       media_aritmetica=(a + b + c) / 3;
+       printf("\nA Média aritmética é: %.f", media_aritmetica);
+    }
+
+    else if(i>10){
+        media_ponderada=(2*a + 3*b + 4*c) / 9;
+        printf("\nA Média ponderada é: %.f", media_ponderada);
+
+  }
+    system("pause");
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ex 4)
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+int main()
+{
+   setlocale(LC_ALL,"portuguese");
+   int timea;
+   int timeb;
+
+   printf("\nDigite o valor do placar de gols do time A:");
+        scanf("%d",&timea);
+
+   printf("\nDigite o valor do placar de gols do time B:");
+        scanf("%d", &timeb);
+
+
+    if(timea == timeb){
+       printf("\nO jogo foi um empate!");
+    }
+
+
+    else if(timea>timeb){
+         printf("\nO vencedor foi o Time A!");
+    }
+
+
+     else if(timea<timeb){
+         printf("\nO vencedor foi o Time B!");
+    }
+
+    system("pause");
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Ex 5)
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+int main ()
+{
+    setlocale(LC_ALL, "portuguese");
+    float altura, largura, comprimento, consumom, litros, cm3, autonomia;
+
+
+    printf ("\nDigite o valor da Altura, da Largura, e do Comprimento do reservatório de água:");
+           scanf ("%f%f%f%*c", &altura, &largura, &comprimento);
+
+    printf ("\nDigite o consumo de litros por dia:");
+            scanf ("%f", &consumom);
+
+    cm3 = (altura * largura * comprimento);
+    litros = cm3/1000;
+    autonomia = litros/consumom;
+
+
+    printf ("\nA capacidade que o reservatório tem em litros é: %.2f", litros);
+    printf ("\nA autonomia do reservatório durará em dias: %.2f", autonomia);
+
+
+    if (autonomia < 2){
+        printf ("\nO consumo de água está elevado!");
+    }
+
+    else if (autonomia == 2 && autonomia <=7){
+            printf ("\nO consumo de água está moderado!");
+
+    }
+
+    else if (autonomia > 7){
+            printf ("\nO consumo de água está reduzido!");
+    }
+
+    system("pause");
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

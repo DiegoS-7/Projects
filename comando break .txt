@@ -1,0 +1,65 @@
+#include <stdio.h>
+
+
+
+int main()
+{
+int opcao;
+printf("\n1- Feijoada");
+printf("\n2- Cachorro Quente");
+printf("\n3- Lasanha");
+printf("\n4- Sopa");
+printf("\n5- Macarronada");
+printf("\n6- Arroz");
+printf("\n7- Pizza");
+printf("\n8- Lanche");
+printf("\n9- Pudim");
+printf("\nSelecione um item do menu:");
+scanf("%d%*c",&opcao);
+
+
+ se for char, só colocar o numero entre aspas simples exemplo case `1`
+switch (opcao)
+{
+case 1:{
+printf("Prato escolhido foi feijoada");
+break;
+}
+case 2:{
+printf("Prato escolhido foi Cachorro Quente");
+break;
+}
+case 3:{
+printf("Prato escolhido foi Lasanha");
+break;
+}
+case 4:{
+printf("Prato escolhido foi Sopa");
+break;
+}
+case 5:{
+printf("Prato escolhido foi Macarronada");
+break;
+}
+case 6:{
+printf("Prato escolhido foi Arroz");
+break;
+}
+case 7:{
+printf("Prato escolhido foi Pizza");
+break;
+}
+case 8:{
+printf("Prato escolhido foi Lanche");
+break;
+}
+case 9:{
+printf("Prato escolhido foi Pudim");
+break;
+}
+default:{
+printf("Opçao inválida!");
+}
+}
+return 0;
+}

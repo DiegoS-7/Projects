@@ -1,0 +1,202 @@
+#include <stdio.h>
+int main()
+{
+int opcao;
+printf("\n\t\tCADASTRO DE PESSOAS");
+printf("\n\t\t1- Incluir");
+printf("\n\t\t2- Exluir");
+printf("\n\t\t3- Alterar");
+printf("\n\t\t4- Consultar");
+printf("\n\t\t5- Sair");
+printf("\n\t\tOpcao: ");
+scanf("%d%*c",&opcao);
+if (opcao==1){
+printf("incluindo....");
+}
+else if (opcao==2){
+printf("excluindo....");
+}
+else if (opcao==3){
+printf("alterando....");
+}
+else if (opcao==4){
+printf("consultando....");
+}
+else if (opcao==5){
+printf("sair....");
+}
+else{
+printf("Opcao invalida");
+}
+
+
+
+return 0;
+}
+
+
+!@#!#!@#!@#!@#!@#!@#!@#
+#include <stdio.h>
+int main()
+{
+float t,p,e,media;
+printf("Digite a nota do trabalho:");
+scanf("%f%*c",&t);
+printf("Digite a nota da prova semestral");
+scanf("%f%*c",&p);
+printf("Digite a nota do exame");
+scanf("%f%*c",&e);
+media = (t*2 + p*3 + e*5)/10;
+printf("Media: %.2f",media);
+
+
+
+if (media>=0 && media<5){
+printf("E");
+}
+if (media>=5 && media<6){
+printf("D");
+}
+if(media>=6 && media<7){
+printf("C");
+}
+if (media>=7 && media<8){
+printf("B");
+}
+if (media>=8 && media<=10){
+printf("A");
+}
+
+
+
+return 0;
+}
+
+
+
+
+2131241512512512512512512512512512
+#include <stdio.h>
+
+
+
+
+
+int main()
+{
+float n1, n2, n3, n4, media;
+
+
+
+
+
+printf("\nDigite a primeira nota: ");
+scanf("%f%*c", &nota1);
+
+
+
+
+
+printf("Digite a segunda nota: ");
+scanf("%f%*c", &nota2);
+
+
+
+
+
+printf("Digite a terceira nota: ");
+scanf("%f%*c", &nota3);
+
+
+
+
+
+printf("Digite a quarta nota: ");
+scanf("%f%*c", &nota4);
+
+
+
+
+
+media = (n1 + n2 + n3 + n4) / 4;
+
+
+
+
+
+if (media > 7) {
+printf("\n Aprovado!");
+} else {
+printf("\n Reprovado!");
+}
+
+
+
+
+
+return 0;
+}
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main()
+
+{
+    setlocale(LC_ALL,"portuguese");
+    int e;
+    float n1, n2, r;
+
+    printf("\tDigite dois numeros:");
+           scanf("%f %f", &n1, &n2);
+
+    printf("\t1 - Media entre os numeros digitados \n");
+    printf("\t2 - Diferença do maior pelo menor \n");
+    printf("\t3 - Produto entre os números digitados \n");
+    printf("\t4 - Divisão do primeiro pelo segundo \n");
+
+    printf("\tQual operação deseja fazer?");
+          scanf("%d", &e);
+
+
+
+    if(e == 1){
+        r = (n1+n2)/2;
+
+    }else if(e == 2){
+        r = (n1 - n2);
+
+        if(r < 0){
+            r = r*-1;
+       }
+
+    }else if(e == 3){
+        r = n1 * n2;
+
+    }else if(e == 4){
+        if(n2 != 0){
+
+            r = n1/n2;
+
+        }else{
+
+            printf("Não é possível dividir um número por 0");
+
+            return 0;
+
+        }
+
+    }else{
+
+        printf("Não existe operacao para esse valor");
+
+    }
+
+    printf("O resultado e %2.f", r);
+
+
+    return 0;
+}
+
+

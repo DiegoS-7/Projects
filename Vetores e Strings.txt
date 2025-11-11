@@ -1,0 +1,539 @@
+Nome:Diego José Campos Silveira Curso:Ciência da Computação
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1)
+#include<stdio.h>
+#include<stdlib.h>
+#include<string.h>
+#include<locale.h>
+
+int main()
+{
+
+    setlocale(LC_ALL,"Portuguese");
+
+    int cod[5], qtd[5], codcliente[10000];
+    int  i, j, k;
+    int x=0, y=0;
+    int codp, qtdigitada;
+
+
+    printf("\nCadastre os produtos:\n");
+    printf("\nDigite o código do cliente igual a 0 para finalizar o programa na hora que desejar...\n");
+
+
+    for(i = 0; i < 5; i++) {
+        printf("Digite o codigo do produto %d:", i + 1);
+               scanf("%d", &cod[i]);
+    }
+
+    printf("\n");
+    for(i = 0; i < 5; i++) {
+        printf("Digite qual é a quantidade disponível do produto %d:", i + 1);
+               scanf("%d", &qtd[i]);
+    }
+
+
+    for (i = 0; i < 10000; i++){
+        printf("\nDigite o Codigo do Cliente:");
+        scanf ("%d", &codcliente[i]);
+
+        if (codcliente[i] == 0 ){
+            printf("\nFinalizando...\n");
+            break;
+        }
+
+        printf("\nDigite o código do produto que você deseja comprar:");
+               scanf ("%d", &codp);
+        printf("\nDigite a quantidade do produto que você deseja comprar:");
+               scanf ("%d", &qtdigitada);
+
+        x=0;
+        for (j = 0; j < 5; j++){
+
+            if (cod[j] == codp){
+                printf("Produto %d requirido. \n", cod[j]);
+                break;
+            }
+
+            x++;
+            if (x >= 5){
+                printf("Produto inexistente.");
+            }
+
+        }
+
+        if (qtd[j] >= qtdigitada){
+            printf("\nQuantidade disponível. O seu pedido foi efetuado com sucesso!.\n");
+
+            qtd[j] = qtd[j] - qtdigitada;
+        }
+        else if (qtd[j] < qtdigitada || x >= 5){
+            printf("\nA compra foi cancelada. Existem %d unidade(s) desse produto.\n", qtd[j]);
+        }
+
+    }
+
+    printf("\nProdutos em Estoque:\n");
+
+    for(i = 0; i < 5; i++) {
+        printf("\tProduto de código %d  Quantidade disponivel: %d\n", cod[i], qtd[i]);
+    }
+
+     system("pause");
+   return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2)
+#include<stdio.h>
+#include<stdlib.h>
+#include<string.h>
+#include<locale.h>
+
+int main() 
+{
+    
+    setlocale(LC_ALL,"Portuguese");
+    
+    int cursol[5],cursolp[5]; 
+    int i,j;
+    
+    for(i = 0; i < 5; i++) {
+        printf("Digite o número da matrícula do aluno %d de Lógica: ", i+1);
+               scanf("%d", &cursol[i]); 
+    }
+    
+    for(j = 0; j < 5; j++) {
+        printf("Digite o número da matrícula do aluno %d de Linguagem de Programação: ", j+1);
+               scanf("%d", &cursolp[j]); 
+    } 
+
+    for(i = 0; i < 5; i++) {    
+        for(j = 0; j < 5; j++) {
+            if (cursol[i] == cursolp[j]){
+                printf("O aluno com matrícula de número %d cursa os dois cursos.\n", curso2[j]);  
+            }   
+        }             
+    }
+            
+     system("pause");
+   return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+3)
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main()
+{
+
+    setlocale(LC_ALL, "Portuguese");
+
+    int i;
+    float tvendas[5], pvendas[5], somatotalvendas=0, comissao[5], maior=0, menor;
+    char nome[15][15], comissaomaior[15], comissaomenor[15];
+
+
+    for(i=0; i<5; i++)
+    {
+
+
+        printf("Digite o nome do %d° vendedor:", i+1);
+               scanf("%s", nome[i]);
+
+        printf("Digite o total de vendas do %d° vendedor: R$", i+1);
+               scanf("%f", &tvendas[i]);
+
+        printf("Digite o percentual do aumento de vendas do %d° vendedor:", i+1);
+               scanf("%f", &pvendas[i]);
+
+        somatotalvendas = somatotalvendas + tvendas[i];
+
+        comissao[i] = tvendas[i] * (pvendas[i]/100 + 1) - tvendas[i];
+
+        if (comissao[i] > maior){
+            maior = comissao[i];
+            strcpy(comissaomaior, nome[i]);
+        }
+        else if (i == 0){
+            maior = comissao[0];
+            strcpy(comissaomaior, nome[0]);
+        }
+
+        if (comissao[i] < menor){
+            menor = comissao[i];
+            strcpy(comissaomenor, nome[i]);
+        }
+        else if (i == 0){
+            menor = comissao[0];
+            strcpy(comissaomenor, nome[0]);
+        }
+
+    }
+
+    for(i=0; i<5; i++){
+        printf("Vendedor:%s Total de vendas:%.2f Porcentagem de vendas:%.0f\n", nome[i], tvendas[i], pvendas[i]);
+    }
+
+    printf("O total de vendas foi de %.2f\n", somatotalvendas);
+    printf("%s irá receber a maior comissão. Sua comissão será de: %.2f\n", comissaomaior, maior);
+    printf("%s irá receber a menor comissão. Sua comissão sera de: %.2f\n", comissaomenor, menor);
+
+    system("pause");
+   return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+4)
+#include<stdio.h>
+#include<stdlib.h>
+#include<string.h>
+#include<locale.h>
+
+int main()
+{
+    setlocale(LC_ALL,"Portuguese");
+
+    int i,j;
+    char nome[7][15], maiorm[15], nomer[15];
+    float media[7], maior, rec=0;
+
+    for(i=0; i < 7; i++){
+        printf("Digite o nome do %d° aluno:", i+1);
+               scanf("%s%*c", nome[i]);
+
+        printf("Digite a média desse aluno:", i+1);
+               scanf("%f", &media[i]);
+
+        if (media[i] > maior){
+            maior = media[i];
+            strcpy(maiorm, nome[i]);
+        }
+        else if (i == 0){
+            maior = media[0];
+            strcpy(maiorm, nome[0]);
+        }
+    }
+
+    printf("%s foi quem obteve a maior média, que foi de %.2f\n",maiorm, maior);
+
+    for(i=0; i < 7; i++){
+        rec = 10 - media[i];
+        strcpy(nomer, nome[i]);
+
+        if (media[i] < 7){
+            printf("\nO aluno(a) %s teve média %.2f e portanto precisa tirar %.2f na recuperação", nomer, media[i], rec);
+
+        }
+    }
+
+    system("pause");
+   return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+5)
+#include<stdio.h>
+#include<stdlib.h>
+#include<string.h>
+#include<locale.h>
+
+int main()
+{
+
+    setlocale(LC_ALL,"Portuguese");
+
+    int i;
+    int codigo[5];
+    char nome [10][20];
+    float preco[5], novopreco[5];
+
+    printf("\nProdutos\n");
+
+    printf("\nPreencha a Tabela...\n");
+
+
+    for(i = 0; i < 5; i++){
+
+        printf("Digite o nome do %d° produto: ", i + 1);
+               scanf("%s%*c", nome[i]);
+
+        printf("Digite o código do %d° produto: ", i + 1);
+               scanf("%d", &codigo[i]);
+
+        printf("Digite o preço do %d° produto: ", i + 1);
+               scanf("%f", &preco[i]);
+
+        printf("\n");
+    }
+
+    printf("\nProdutos antes da correção de preços:\n");
+
+    for(i = 0; i < 5; i++) {
+        printf(" Código: %d    Produto: %s    Preco: R$ %.2f   \n", codigo[i], nome[i], preco[i]);
+    }
+
+    for(i = 0; i < 5; i++){
+        if (preco[i] > 1000 && codigo[i] % 2 == 0){
+            novopreco[i] = preco[i] * 1.2;
+        }
+        else if (codigo[i] % 2 == 0){
+            novopreco[i] = preco[i] * 1.15;
+        }
+
+        else if (preco[i] > 1000){
+            novopreco[i] = preco[i] * 1.1;
+        }
+        else {
+            novopreco[i] = preco[i];
+        }
+    }
+
+    printf("\nProdutos após a correção de preços:\n");
+
+    for(i = 0; i < 5; i++){
+        printf(" Código: %d   Produto: %s   Preco: R$ %.2f  \n", codigo[i], nome[i], novopreco[i]);
+    }
+
+
+     system("pause");
+   return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+6)
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main()
+{
+
+    setlocale(LC_ALL,"Portuguese");
+
+    int i, j=0, k=0;
+    int vet1[10], vet2[5], resultante1[10], resultante2[10];
+    int soma = 0, divisores[15];
+
+    printf("Digite os valores do primeiro vetor:\n");
+    for (i = 0; i < 10; i++){
+        printf("Valor %d: ", i+1);
+               scanf ("%d", &vet1[i]);
+    }
+
+    printf("Digite 5 valores para o segundo vetor\n");
+    for (i = 0; i < 5; i++){
+        printf("Vetor %d: ", i+1);
+               scanf ("%d", &vet2[i]);
+    }
+
+
+    for (i=0; i<5;i++){
+        soma = soma + vet2[i];
+    }
+
+    printf("O primeiro vetor resultante será igual a: ");
+           printf("(");
+    for (i = 0; i < 10; i++){
+            
+        if (vet1[i] % 2 == 0 && vet1[i] != 0){
+            resultante1[j] = soma + vet1[i];
+            printf("%d ", resultante1[j]);
+        }
+        else {
+            resultante1[j] = 0;
+            j--;
+        }
+        j++;
+    }
+    printf(")");
+
+
+    for (i = 0; i < 10; i++){
+        resultante2[i] = 0;
+        for (j = 0; j < 5; j++){
+            if (vet1[i] % 2 != 0){
+            if (vet1[i] % vet2[j] == 0 && vet2[j] != 1){
+                resultante2[i] = resultante2[i] + 1;
+     }
+      }
+       }
+        }
+
+    printf("\nO segundo vetor resultante será igual a:");
+
+    printf("(");
+    for (i = 0; i < 10; i++){
+        printf("%d ", resultante2[i]);
+    }
+    printf(")");
+
+    system("pause");
+   return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+7)
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+#include <string.h>
+
+int main()
+{
+
+    setlocale(LC_ALL,"Portuguese");
+
+    int i, j=0;
+    int vet1[10], vet2[10];
+
+
+    printf ("\nDigite os valores relacionados ao vetor:");
+
+    for ( i = 0; i < 10; i++){
+        printf ("\nVetor %d: ", i+1);
+                scanf ("%d", &vet1[i]);
+
+    }
+
+    printf ("Vetor total é:(");
+    for ( i = 0; i < 10; i++) {
+        if (vet1[i] > 0 ){
+            vet2[j] = vet1[i];
+            printf ("%d", vet2[j]);
+        }
+        else {
+            vet2[j] = 0;
+            j--;
+        }
+        j++;
+    }
+    printf (")");
+
+     system("pause");
+   return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+8)
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+#include <string.h>
+#define x 100
+
+int main()
+{
+
+    setlocale(LC_ALL,"Portuguese");
+
+    int i, j;
+    int final;
+    char frase[x];
+
+
+    printf("Digite a frase ou palavra desejada: ");
+           fgets(frase, x, stdin);
+
+
+    for (i = 0; i != '\0'; i++){
+        frase[i] = frase[i+1];
+    }
+
+
+    for (i = 0; frase[i] != '\0'; i++){
+        final = i;
+    }
+
+    char invert[final];
+
+    invert[final] = frase[i];
+
+    for( i = 0, j = 1; i < final; i++, j++){
+        invert[final - j] = frase[i];
+    }
+    strcpy(frase, invert);
+
+
+    for(i = 0; frase[i] !='\0'; i++){
+        if(frase[i] != ' ' && frase[i]!='A' && frase[i]!='E' && frase[i]!='I' && frase[i]!='O' && frase[i]!='U' && frase[i]!='a' && frase[i]!='e' && frase[i]!='i' && frase[i]!='o' && frase[i]!='u'){
+            frase[i]='#';
+        }
+    }
+
+    printf("\nSua escrita após as substituições: %s\n", frase);
+
+     system("pause");
+   return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+9)
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+#include <string.h>
+
+char frase[150];
+char vet[100][50];
+int x, a, b;
+int palavra;
+
+int main()
+{
+
+    setlocale(LC_ALL,"Portuguese");
+
+    palavra=1;
+
+    printf("Digite a frase ou palavra desejada, com o máximo de 150 caracteres: ");
+           gets(frase);
+    for( x = 0; x < strlen(frase); x++ ){
+        if(frase[x] != ' ' ){
+           vet[a][b] = frase[x];
+           b++;
+        }
+        else{
+            a++;
+            b=0;
+            palavra++;
+        }
+    }
+    printf("\nSeu texto tem %d palavras.\n",palavra);
+
+    for( x = 0; x < palavra; x++ ) {
+        printf("\nPalavra na posição %d do vetor é: %s\n",x,vet[x]);
+    }
+
+
+     system("pause");
+   return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+10)
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+#include <string.h>
+
+int main()
+{
+
+    char frase[150];
+    int t, i;
+    int posicao;
+
+    printf("Escreva a frase ou palavra desejada: ");
+          fgets(frase, sizeof(frase), stdin);
+
+    t = strlen(frase);
+
+    for ( i = 0, posicao = 0; i < t; i++, posicao++) {
+        if (frase[posicao] == ' ') {
+            posicao++;
+        }
+        frase[i] = frase[posicao];
+    }
+
+    t = strlen(frase);
+
+    printf("\nA frase sem espaços: %s\n", frase);
+    printf("\nA frase digitada tem exatos %d caracteres, pode conferir\n", t-1);
+
+     system("pause");
+   return 0;
+}

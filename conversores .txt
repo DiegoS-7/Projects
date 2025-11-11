@@ -1,0 +1,35 @@
+[19:21] GABRIEL GONÇALVES FREITAS
+Ae negada eu fiz um conversor decimal pra binario #include <stdio.h>
+#include <locale.h>#define V 8
+int main(void){​​
+{​​setlocale(LC_ALL, "Portuguese");
+int dec, bin[V], aux; printf("Insira o decimal: ");
+scanf("%d", &dec); for(aux = 0; aux < V; aux++){​​
+bin[aux] = dec%2;
+dec = dec/2;
+}​​ printf("\n\t");
+for(aux = V-1; aux >= 0; aux--){​​
+printf("%d", bin[aux]);
+}​​
+}​​
+}​​
+
+
+
+[19:21] GABRIEL GONÇALVES FREITAS
+Fiz o inverso também#include <stdio.h>
+#include <locale.h>
+#include <math.h>#define V 8
+int main(void)
+{​​setlocale(LC_ALL, "Portuguese");
+int bin[V], aux, res; printf("Insira o binário a ser convertido para decimal: \n");
+for(aux = V-1; aux >= 0; aux--){​​
+scanf("%d", &bin[aux]);
+}​​ for(aux = 0; aux < V; aux++){​​
+//pow(<base>, <expoente>)
+bin[aux] = pow(2,aux)*bin[aux];
+}​​ res = bin[0]+bin[1]+bin[2]+bin[3]+bin[4]+bin[5]+bin[6]+bin[7];
+printf("\n\t%d", res);
+}​​
+ heart 1
+

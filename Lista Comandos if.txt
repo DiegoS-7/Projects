@@ -1,0 +1,361 @@
+Diego José Campos Silveira - Curso Ciências da Computação 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Exercício 1:
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+int main()
+{
+setlocale(LC_ALL,"portuguese");
+int numero;
+
+printf("Digite um número inteiro: \n");
+
+scanf("%d",&numero);
+
+if (numero>10){
+printf("O número é maior que 10");
+}
+if (numero == 10){
+    printf("o número é igual a 10");
+}
+else{
+printf("O número é menor que 10");
+}
+
+return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Exercício 2:
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main()
+{
+    setlocale(LC_ALL, "portuguese");
+
+    int n1;
+    int n2;
+
+    printf("Insira dois números:\n");
+    scanf("%d %d", &n1, &n2);
+
+    if(n1 == n2){
+        printf("Os números inseridos são iguais.\n");
+    }
+    else{
+        printf("Os números inseridos são diferentes.\n");
+    }
+
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Exercício 3:
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main()
+{ setlocale(LC_ALL,"portuguese");
+int n_a;
+int n_b;
+int resultado;
+
+
+    printf("Insira dois números:\n");
+
+    scanf("%d %d", &n_a, &n_b);
+
+    resultado = n_a%n_b;
+
+
+   if(resultado == 0){
+      printf("Esse número será divisível \n");
+   }
+
+
+   if(resultado != 0){
+      printf("Esse número não será divisível \n");
+    }
+
+
+
+    return 0;
+
+    }
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Exercício 4:
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main()
+{
+    setlocale(LC_ALL, "portuguese");
+
+    int numero_a;
+    int numero_b;
+    int resultado;
+
+    printf("Insira dois números:\n");
+    scanf("%d %d", &numero_a, &numero_b);
+
+    resultado = numero_a%numero_b;
+
+    if(resultado == 0){
+        printf("Este número é divisível por A\n");
+    }
+    if(resultado != 0){
+        printf("Este número não é divisível por A\n");
+    }
+
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Exercício 5:
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+int main()
+{
+    setlocale(LC_ALL, "portuguese");
+
+    int n1,n2;
+    printf("Digite dois valores:");
+
+    scanf("%d",&n1);
+    scanf("%d",&n2);
+
+if(n1>n2){
+printf("\n%d é maior que %d", n1,n2);
+}
+
+else{
+printf("\n%d é maior que %d", n2,n1);
+}
+
+
+    return 0;
+
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Exercício 6:
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+int main()
+{
+    setlocale(LC_ALL, "portuguese");
+
+    int numeroa, numerob;
+    printf("\nDigite dois números");
+          scanf ("%d %d", &numeroa, &numerob);
+
+    if(numeroa > numerob){
+        printf("\nA ordem crescente é a seguinte: %d, %d", numerob, numeroa);
+
+    }
+
+    if(numeroa < numerob) {
+       printf("\nA ordem crescente é a seguinte:%d, %d", numeroa, numerob);
+
+    }
+
+
+
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Exercício 7:
+#include <stdio.h>
+#include <stdio.h>
+#include <locale.h>
+#include <math.h>
+
+int main(){
+setlocale(LC_ALL, "portuguese");
+
+
+int a, b, c;
+float delta, x1, x2;
+
+    printf("\nDigite o valor de a:");
+           scanf("%d", &a);
+    printf("\nDigite o valor de b:");
+           scanf("%d", &b);
+    printf("\nDigite o valor de c:");
+           scanf("%d", &c);
+
+    delta = (b*b)-(4*a*c);
+
+
+    if(delta < 0){
+       printf("\n Não existe uma raiz real para equação inserida. Verifique os valores e digite-os novamente.");
+    }
+
+    else{
+        x1 = (-b+sqrt(delta))/(2*a);
+        x2 = (-b-sqrt(delta))/(2*a);
+              printf("\nAs raízes da equação são x1 = %.3f e x2 = %.3f", x1, x2);
+    }
+
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Exercício 8:
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    char senha[20]="batatafrita";
+    char novasenha[20];
+
+         printf ("Digite a senha:");
+                scanf( "%s", novasenha);
+
+
+if (strcmp(senha,novasenha)==0) {
+    printf("Acesso permitido");
+}
+else{
+ printf("Acesso negado");
+}
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Exercício 9:
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+int main()
+{
+    setlocale(LC_ALL,"portuguese");
+
+ char nome[50];
+ float nota1, nota2, nota3, media;
+ int faltas;
+
+  printf("\nNome do Aluno:");
+         scanf("%s",nome);
+  printf("\nPrimeira Nota:");
+         scanf("%f", &nota1);
+  printf("\nSegunda Nota:");
+         scanf("%f", &nota2);
+  printf("\nTerceira Nota:");
+         scanf("%f", &nota3);
+  printf("\nNúmero de Faltas:");
+         scanf("%d", &faltas);
+
+  media=(nota1+nota2+nota3)/3;
+
+  if(faltas >= 20){
+     printf("\nReprovado por faltas.");
+}
+
+  else if (media < 7){
+     printf("\nReprovado por média.");
+  }
+  else{
+     printf("\nAprovado");
+  }
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Exercício 10:
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+int main()
+{
+    setlocale(LC_ALL, "portuguese");
+
+
+    float num;
+
+
+    printf("\n Digite um número:");
+           scanf("%f", &num);
+
+    if(num<=90 && num>=20){
+       printf("\n O número %.2f está entre o 20 e o 90.", num);
+    }
+
+   else{
+       printf("\n O número %.2f não está entre o 20 e o 90.", num);
+
+   }
+
+
+
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Exercício 11:
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+
+int main()
+{
+setlocale(LC_ALL, "portuguese");
+
+    float valor;
+    printf("\n Valor do produto: R$");
+           scanf("%f", &valor);
+
+
+
+    if(valor<20){
+        printf("\n O valor do produto para revender será R$ %.2f", valor*1.45);
+    }
+
+
+
+    else{
+        printf("\n O valor do produto para revender será R$ %.2f", valor*1.3);
+    }
+
+
+
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Exercício 12:
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main()
+{
+setlocale(LC_ALL, "portuguese");
+
+float salario;
+
+printf("Digite a Faixa Salarial do Funcionário:R$");
+       scanf("%f", &salario);
+
+
+    if (salario<=600){
+        printf("\nSalário com o aumento proposto será R$ %.2f", salario*1.3);
+    }
+
+     else if(salario<=1100) {
+             printf("\nSalário com o aumento proposto será R$ %.2f", salario*1.25);
+     }
+
+     else if (salario<=2400){
+             printf("\nSalário com o aumento proposto será R$ %.2f", salario*1.2);
+     }
+
+     else if (salario<=3550){
+             printf("\nSalário com o aumento proposto será R$ %.2f", salario*1.15);
+     }
+
+     else{
+        printf("\nSalário com o aumento proposto será R$ %.2f", salario*1.1);
+     }
+
+    return 0;
+}
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
