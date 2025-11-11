@@ -1,0 +1,27 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+int main()
+{
+    setlocale(LC_ALL, "portuguese");
+
+
+    float num;
+
+
+    printf("\n Digite um número:");
+           scanf("%f", &num);
+
+    if(num<=90 && num>=20){
+       printf("\n O número %.2f está entre o 20 e o 90.", num);
+    }
+
+   else{
+       printf("\n O número %.2f não está entre o 20 e o 90.", num);
+
+   }
+
+
+
+    return 0;
+}

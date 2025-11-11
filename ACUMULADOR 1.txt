@@ -1,0 +1,21 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+
+    int x;
+    float soma, preco;
+
+    soma=0;
+
+    for(x=1;x<=10;x=x+1){
+        printf("\nDigite o preco do produto:");
+        scanf("%f%*c", &preco);
+        soma = soma + preco;
+
+    }
+     printf("\nTotal a pagar: %.2f", soma);
+
+    return 0;
+}

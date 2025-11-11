@@ -1,0 +1,36 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main()
+{
+setlocale(LC_ALL, "portuguese");
+
+float salario;
+
+printf("Digite a Faixa Salarial do Funcionário:R$");
+       scanf("%f", &salario);
+
+
+    if (salario<=600){
+        printf("\nSalário com o aumento proposto será R$ %.2f", salario*1.3);
+    }
+
+     else if(salario<=1100) {
+             printf("\nSalário com o aumento proposto será R$ %.2f", salario*1.25);
+     }
+
+     else if (salario<=2400){
+             printf("\nSalário com o aumento proposto será R$ %.2f", salario*1.2);
+     }
+
+     else if (salario<=3550){
+             printf("\nSalário com o aumento proposto será R$ %.2f", salario*1.15);
+     }
+
+     else{
+        printf("\nSalário com o aumento proposto será R$ %.2f", salario*1.1);
+     }
+
+    return 0;
+}

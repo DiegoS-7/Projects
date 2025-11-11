@@ -1,0 +1,52 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+
+int senha=1234;
+int senhanova;
+int tentativas=3;
+
+
+
+while(tentativas > 0){
+printf("Digite a senha para acessar.");
+scanf("%d%*c",&senhanova);
+
+
+
+if (senhanova==senha){
+printf("Acesso permitido\n");
+break;
+}
+else{
+printf("Acesso negado\n");
+tentativas--;
+printf("Tentativas restantes: %d\n", tentativas);
+}
+}
+
+//ou
+
+/*int senha=1234;
+int senhanova;
+int contador=0;
+
+while(contador<3){
+printf("Digite a senha para acessar.");
+scanf("%d%*c",&senhanova);
+if (senhanova==senha){
+printf("Acesso permitido");
+//contador=3;
+break;
+}
+else{
+printf("Acesso negado");
+contador++;
+}
+}
+*/
+
+    return 0;
+}

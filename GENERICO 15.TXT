@@ -1,0 +1,42 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+int main()
+{
+    setlocale(LC_ALL, "portuguese");
+    int i;
+    float a, b, c, media_aritmetica, media_ponderada;
+
+    printf("\nDigite um número inteiro e positivo:");
+           scanf("%d",&i);
+
+
+    if(i<=0){
+       printf("\nOpa amigão por favor digite um valor inteiro e positivo:");
+
+    }
+
+    if(i>0){
+       printf("\nDigite o valor correspondente de A:");
+              scanf("%f",&a);
+       printf("\nDigite o valor correspondente de B:");
+              scanf("%f",&b);
+       printf("\nDigite o valor correspondente de C:");
+              scanf("%f",&c);
+
+    }
+
+    if((i%2)== 0){
+       media_aritmetica=(a + b + c) / 3;
+       printf("\nA Média aritmética é: %.f", media_aritmetica);
+    }
+
+    else if(i>10){
+        media_ponderada=(2*a + 3*b + 4*c) / 9;
+        printf("\nA Média ponderada é: %.f", media_ponderada);
+
+     system("pause");
+    }
+
+    return 0;
+}

@@ -1,0 +1,33 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+int main()
+{
+   setlocale(LC_ALL,"portuguese");
+   int timea;
+   int timeb;
+
+   printf("\nDigite o valor do placar de gols do time A:");
+        scanf("%d",&timea);
+
+   printf("\nDigite o valor do placar de gols do time B:");
+        scanf("%d", &timeb);
+
+
+    if(timea == timeb){
+       printf("\nO jogo foi um empate!");
+    }
+
+
+    else if(timea>timeb){
+         printf("\nO vencedor foi o Time A!");
+    }
+
+
+     else if(timea<timeb){
+         printf("\nO vencedor foi o Time B!");
+    }
+
+    system("pause");
+    return 0;
+}

@@ -1,0 +1,27 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+int numero;
+char resposta;
+resposta='s';
+while(resposta=='s'){
+printf("\nDigite um numero inteiro:");
+scanf("%d%*c",&numero);
+if (numero%2==0){
+printf("\nNumero e par");
+}
+else{
+printf("\nNumero e impar");
+}
+printf("Deseja avaliar outro numero?");
+scanf("%c%*c",&resposta);
+}
+
+
+    }
+
+
+    return 0;
+}

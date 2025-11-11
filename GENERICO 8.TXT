@@ -1,0 +1,20 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    char senha[20]="batatafrita";
+    char novasenha[20];
+
+         printf ("Digite a senha:");
+                scanf( "%s", novasenha);
+
+
+if (strcmp(senha,novasenha)==0) {
+    printf("Acesso permitido");
+}
+else{
+ printf("Acesso negado");
+}
+    return 0;
+}

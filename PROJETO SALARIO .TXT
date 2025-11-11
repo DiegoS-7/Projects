@@ -1,0 +1,21 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    float s, ns;
+    printf ("Digite o salario atual do funcionario");
+    scanf ("%f",&s);
+    if (s<= 500){
+        ns = (s * 1.20);
+        printf ("\nSeu novo salário sera de:%.f",ns);
+    }
+        else { ns = (s*1.10);
+
+        printf("\nSeu novo salario será de:%.f"),ns;
+        }
+
+
+
+    return 0;
+}

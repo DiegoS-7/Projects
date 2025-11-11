@@ -1,0 +1,19 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+  double p1, p2, media;
+  printf("\nDigite as duas notas porra");
+  scanf ("%lf%lf",&p1,&p2);
+  media = p1 + p2 /2;
+  printf("\nmedia:%.lf",media);
+
+  if (media>=7){
+    printf("\naprovado");
+  }
+else{
+     printf("\nreprovado burro");
+     }
+    return 0;
+}

@@ -1,0 +1,119 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <math.h>
+int main()
+{
+
+  /* float sen=0, cos=0, tg=0, a1=0,a2=0, hp=0;
+   int sair;
+   int opcao;
+   char resp;
+
+   a1= 3.0;
+   a2= 4.0;
+   hp = pow((a1*a1)+(a2*a2),0.5);
+   resp = 's';
+
+
+while(resp=='s'){
+
+
+   printf("\nDigite o valor do cateto adjacente:");
+          scanf("%f%*c", &a1);
+   printf("\nDigite o valor do cateto oposto:");
+          scanf("%f%*c", &a2);
+
+
+   printf("\nEscolha o que deseja calcular:1-Seno 2-Cosseno 3-Tagente 4-Sair");
+          scanf("%d%*c", &opcao);
+
+   if (opcao == 1){
+      sen = a1/hp;
+      printf("\n O resultado do seno: %.2f", a1/hp,sen);
+   }
+
+   else if (opcao == 2){
+      cos = a2/hp;
+      printf("\n O resultado do cosseno: %.2f", a2/hp,cos);
+   }
+
+   else if (opcao == 3){
+      tg = a1/a2;
+      printf("\nO resultado da tangente: %.2f", a1/a2, tg);
+   }
+
+   else if (opcao == 4){
+      printf("\n Confirme para encerrar o programa", sair);
+      break;
+   }
+   else {
+     printf("\n Opcao Invalida");
+   }
+
+   printf("\n Deseja continuar calculando? Sim --> s");
+         scanf("%c%*c", &resp);
+}*/
+
+///ou
+
+int opcao;
+char resposta;
+double seno,cosseno, tangente,angulo;
+
+
+
+printf("\nDeseja realizar calculos trigonometricos?");
+scanf("%c%*c",&resposta);
+
+
+
+while(resposta=='s'){
+system("cls") ;//limpar a tela
+printf("\n1-Seno\n2-Cosseno\n3-Tangente\n4-Sair\nOpcao:");
+scanf("%d%*c",&opcao);
+if (opcao==1){
+printf("Digite o angulo:");
+scanf("%lf%*c",&angulo);
+seno = sin(angulo*3.14/180);//para transformar de radianos
+printf("\nSeno do angulo %.1lf = %lf",angulo,seno);
+printf("\nPressione qualquer tecla para continuar");
+getch();//aguardo pressionar uma tecla
+system("cls");
+printf("\nDeseja realizar calculos trigonometricos?");
+scanf("%c%*c",&resposta);
+}
+if (opcao==2){
+printf("Digite o angulo:");
+scanf("%lf%*c",&angulo);
+cosseno = cos(angulo*3.14/180);//para transformar de radianos
+printf("\nCosseno do angulo %.1lf = %lf",angulo,cosseno);
+printf("\nPressione qualquer tecla para continuar");
+getch();//aguardo pressionar uma tecla
+system("cls");
+printf("\nDeseja realizar calculos trigonometricos?");
+scanf("%c%*c",&resposta);
+}
+if (opcao==3){
+printf("Digite o angulo:");
+scanf("%lf%*c",&angulo);
+tangente = tan(angulo*3.14/180);//para transformar de radianos
+printf("\Tangente do angulo %.1lf = %lf",angulo,tangente);
+printf("\nPressione qualquer tecla para continuar");
+getch();//aguardo pressionar uma tecla
+system("cls");
+printf("\nDeseja realizar calculos trigonometricos?");
+scanf("%c%*c",&resposta);
+}
+if(opcao==4){
+printf("\nObrigado por usar nosso sistema. Encerrando...");
+resposta='n';
+}
+if (opcao<1 || opcao>4){
+printf("\nOpcao invalida. Pressione qualquer tecla para continuar");
+getch();//aguardo pressionar uma tecla
+system("cls") ;//limpar a tela
+}
+}
+
+    return 0;
+}

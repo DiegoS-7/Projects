@@ -1,0 +1,47 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+
+int main()
+{
+
+setlocale(LC_ALL,"portuguese");
+
+
+    float preco,novop;
+    char classif[50];
+
+
+    printf("\nDigite o preço do produto que deseja:");
+           scanf("%f%*c", &preco);
+
+    if(preco <= 50){
+        novop = preco + preco *0.05;
+    }
+    else if(preco > 50 && preco <= 100){
+            novop = preco + preco *0.1;
+    }
+    else{
+        novop = preco + preco *0.15;
+    }
+
+    if(novop <= 80){
+        strcpy(classif,"Produto Barato");
+    }
+    else if(novop > 80 && novop <= 120){
+            strcpy(classif,"Produto Normal");
+    }
+    else if(novop > 120 && novop <= 200){
+            strcpy(classif,"Produto Caro");
+    }
+    else{
+        strcpy(classif,"Produto Muito Caro");
+    }
+
+    printf("\nO preço novo será de %.2f e o produto é classificado como %s.", novop,classif);
+
+
+ system("pause");
+return 0;
+}

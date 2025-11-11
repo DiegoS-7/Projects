@@ -1,0 +1,32 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main()
+{ setlocale(LC_ALL,"portuguese");
+int n_a;
+int n_b;
+int resultado;
+
+
+    printf("Insira dois números:\n");
+
+    scanf("%d %d", &n_a, &n_b);
+
+    resultado = n_a%n_b;
+
+
+   if(resultado == 0){
+      printf("Esse número será divisível \n");
+   }
+
+
+   if(resultado != 0){
+      printf("Esse número não será divisível \n");
+    }
+
+
+
+    return 0;
+
+    }

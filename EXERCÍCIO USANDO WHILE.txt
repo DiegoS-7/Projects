@@ -1,0 +1,120 @@
+#include <stdio.h>
+
+#include <stdlib.h>
+
+#include <locale.h>
+
+#include <math.h>
+
+#include <string.h>
+
+
+
+
+int main()
+
+{
+
+ /*int a, b, c, d, e; char s, x, y, z; float f;
+
+ z = 's'; a = b = c = d = e = 0;
+
+
+
+ while (z == 's'){
+
+     printf("Digite o sexo da pessoa (m para mulher e h para homem): ");
+
+     scanf ("%c%*c", &s);
+
+
+
+     printf("\nA pessoa gostou do produto ? Resposta- ");
+
+     scanf ("%c%*c", &y);
+
+
+
+     printf("\nDeseja continuar ? Resposta- ");
+
+     scanf ("%c%*c", &z);
+
+
+
+     if (y == 's'){
+
+        a = a + 1;
+
+     }
+
+
+
+     if (y == 'n'){
+
+        b = b +1;
+
+     }
+
+
+
+     if (s == 'm' && y == 's')
+
+     {
+
+        c = c +1;
+
+     }
+
+
+
+     if (s == 'h' && y == 's')
+
+     {
+
+        d = d + 1;
+
+     }
+
+
+
+     if (s == 'h')
+
+     {
+
+        e = e +1;
+
+     }
+
+ }
+
+
+
+ printf("\nA quantidade de pessoas que responderam sim: %d", a);
+
+ printf("\nA quantidade de pessoas que responderam nao: %d", b);
+
+ printf("\nA quantidade de mulheres que responderam sim e de: %d", c);
+
+ printf("\nPorcentagem de homens que responderam sim %f", f = d*100/e);
+*/
+
+///ou
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+return 0;
+
+}

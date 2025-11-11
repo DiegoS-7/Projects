@@ -1,0 +1,40 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+int main ()
+{
+    setlocale(LC_ALL, "portuguese");
+    float altura, largura, comprimento, consumom, litros, cm3, autonomia;
+
+
+    printf ("\nDigite o valor da Altura, da Largura, e do Comprimento do reservatório de água:");
+           scanf ("%f%f%f%*c", &altura, &largura, &comprimento);
+
+    printf ("\nDigite o consumo de litros por dia:");
+            scanf ("%f", &consumom);
+
+    cm3 = (altura * largura * comprimento);
+    litros = cm3/1000;
+    autonomia = litros/consumom;
+
+
+    printf ("\nA capacidade que o reservatório tem em litros é: %.2f", litros);
+    printf ("\nA autonomia do reservatório durará em dias: %.2f", autonomia);
+
+
+    if (autonomia < 2){
+        printf ("\nO consumo de água está elevado!");
+    }
+
+    else if (autonomia == 2 && autonomia <=7){
+            printf ("\nO consumo de água está moderado!");
+
+    }
+
+    else if (autonomia > 7){
+            printf ("\nO consumo de água está reduzido!");
+    }
+
+    system("pause");
+    return 0;
+}

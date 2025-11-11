@@ -1,0 +1,28 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+int main(){
+    setlocale(LC_ALL, "portuguese");
+
+    int senha, permite, i;
+    permite = 123;
+
+    for(i=2; i>=0; i--){
+        printf("\n\nDigite a senha: ");
+               scanf("%d%*c", &senha);
+
+        if(senha == permite){
+            printf("\nAcesso Permitido");
+                   break;
+        }
+
+        else{
+            printf("\nAcesso Negado. Por obséquio, digite novamente. \nRestam apenas %d tentativas para seu acesso ser negado permanentemente.", i);
+        }
+
+    }
+
+     system ("pause");
+    return 0;
+}

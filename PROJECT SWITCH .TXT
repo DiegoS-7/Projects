@@ -1,0 +1,60 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+int opcao;
+float n1,n2,media;
+printf("\n1- Calcular a média");
+printf("\n2- Calcular o maior");
+printf("\n3- Calcular o menor");
+printf("\n4- Encerrar");
+printf("\nSelecione um item do menu:");
+scanf("%d%*c",&opcao);
+
+
+
+switch (opcao)
+{
+case 1:{
+printf("Digite dois numeros reais:");
+scanf("%f%f%*c",&n1,&n2);
+media = (n1 + n2)/2;
+printf("Media = %.2f",media);
+break;
+}
+case 2:{
+printf("Digite dois numeros reais:");
+scanf("%f%f%*c",&n1,&n2);
+if (n1>n2){
+printf("%f e maior que %.2f",n1,n2);
+}
+if (n2>n1){
+printf("%f e maior que %.2f",n2,n1);
+}
+
+
+
+break;
+}
+case 3:{
+printf("Digite dois numeros reais:");
+scanf("%f%f%*c",&n1,&n2);
+if (n1<n2){
+printf("%f e menor que %.2f",n1,n2);
+}
+if (n2<n1){
+printf("%f e menor que %.2f",n2,n1);
+}
+break;
+}
+case 4:{
+printf("Encerrando o programa....");
+break;
+}
+default:{
+printf("Opçao inválida!");
+}
+}
+return 0;
+}

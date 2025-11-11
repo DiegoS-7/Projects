@@ -1,0 +1,24 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+int main()
+{
+    setlocale(LC_ALL, "portuguese");
+    int numeroa, numerob;
+    printf("\nDigite dois números");
+    scanf ("%d %d", &numeroa, &numerob);
+
+    if(numeroa > numerob){
+        printf("\nA ordem crescente é a seguinte: %d, %d", numerob, numeroa);
+
+    }
+
+    if(numeroa < numerob) {
+       printf("\nA ordem crescente é a seguinte:%d, %d", numeroa, numerob);
+
+    }
+
+
+
+    return 0;
+}
